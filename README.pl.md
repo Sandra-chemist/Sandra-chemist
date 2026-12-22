@@ -15,6 +15,7 @@
 - 📱 Specjalizuję się we **Flutterze i Darcie**, wydaję aplikacje na **iOS i Androida**
 - 🧱 Piszę w **Clean Architecture**, z podziałem na funkcje, z **BLoC / Cubit**
 - 🔌 Integrowałam **SALESmanago**, **Magento**, **Adyen** (płatności) i **Storyly** (stories w aplikacji) w aplikacjach produkcyjnych
+- 🌐 Łączę aplikacje z backendem zarówno przez **REST API** (endpointy), jak i **GraphQL**
 - 🧪 Dbam o testy (`bloc_test`, `mocktail`) i porządny git flow
 - ⚗️ Chemia to moja druga pasja, dlatego część moich aplikacji jest o niej
 
@@ -25,6 +26,8 @@
   <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
   <img alt="iOS" src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img alt="REST API" src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" />
+  <img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
